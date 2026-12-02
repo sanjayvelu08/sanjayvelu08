@@ -2,9 +2,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-light.svg" width="100%" alt="Sanjay V — Full-Stack Developer, CSE Student and Builder">
+    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
+    <img src="sanjay-profile.png" width="100%" alt="Sanjay V — Full-Stack Developer, CSE Student and Builder">
   </picture>
 </p>
 
@@ -39,7 +39,7 @@
       <p><em>“Learn by building. Improve with every iteration.”</em></p>
     </td>
     <td width="35%" align="center" valign="middle">
-      <img src="assets/sanjay-profile.png" width="220" alt="Sanjay V profile photograph">
+      <img src="sanjay-profile.png" width="220" alt="Sanjay V profile photograph">
     </td>
   </tr>
 </table>
